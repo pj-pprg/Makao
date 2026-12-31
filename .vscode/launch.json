@@ -1,0 +1,16 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "C#: Makao [http]",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "C:\\Users\\kacpe\\Documents\\PJATK\\PPRG1\\Makao-1\\Makao\\Makao.csproj",
+            "launchProfileName": "http",
+            "launchConfigurationId": "http"
+        }
+    ]
+}
